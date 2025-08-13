@@ -1,0 +1,173 @@
+{
+	"info": {
+		"_postman_id": "d903134f-0530-4c29-b036-28c11537b918",
+		"name": "ExpertSoft",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "46366390",
+		"_collection_link": "https://diegoariza.postman.co/workspace/Diego-Ariza's-Workspace~9060e924-e26d-4c42-891c-e8fa6323a122/collection/46366390-d903134f-0530-4c29-b036-28c11537b918?action=share&source=collection_link&creator=46366390"
+	},
+	"item": [
+		{
+			"name": "Get all invoices",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:3000/invoices",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "3000",
+					"path": [
+						"invoices"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Get by id",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:3000/invoices/FAC1208",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "3000",
+					"path": [
+						"invoices",
+						"FAC1208"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Create a invoice",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"invoice_id\":\"FAC9999\",\n    \"platform\":\"Nequi\",\n    \"billing_period\":\"2025-06\",\n    \"invoiced_amount\":\"6589200\",\n    \"paid_amount\":\"3265999\",\n    \"transaction_id\":\"TXN100\"\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:3000/invoices",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "3000",
+					"path": [
+						"invoices"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Update a invoice",
+			"request": {
+				"method": "PUT",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"platform\":\"Nequi\",\n    \"billing_period\":\"2025-06\",\n    \"invoiced_amount\":\"6589200\",\n    \"paid_amount\":\"4265999\",\n    \"transaction_id\":\"TXN100\"\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:3000/invoices/FAC9999",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "3000",
+					"path": [
+						"invoices",
+						"FAC9999"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Delete a invoice",
+			"request": {
+				"method": "DELETE",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:3000/invoices/FAC9999",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "3000",
+					"path": [
+						"invoices",
+						"FAC9999"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Get total paid",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:3000/invoices-total-paid",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "3000",
+					"path": [
+						"invoices-total-paid"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Get invoices pending",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:3000/invoices-pending",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "3000",
+					"path": [
+						"invoices-pending"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Get transactions by platform",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		}
+	]
+}
